@@ -67,14 +67,6 @@ I'm a software engineer with nearly two decades of experience building, deployin
 
 ---
 
-## 🎓 Certifications & Education
-
-- **Asterisk Certified Essentials** (dCAA)
-- **Foundations of Project Management**
-- **Bachelor of Computer Applications**
-
----
-
 ## 🎯 Currently Focused On
 
 - Bringing modern **AI** into traditional **PBX / IP-PBX** systems to build smarter, optimized, AI-enabled voice solutions
